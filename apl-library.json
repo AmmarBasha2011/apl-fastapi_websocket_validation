@@ -1,0 +1,20 @@
+{
+  "name": "fastapi_websocket_validation",
+  "package": "fastapi-websocket-validation",
+  "version": "1.0.0",
+  "title": "مكتبة fastapi_websocket_validation — مكتبة fastapi_websocket_validation للغة APL للغة APL",
+  "description": "مكتبة fastapi_websocket_validation للغة APL. كلمات عربية للغة APL تلف حزمة fastapi_websocket_validation.",
+  "entry": "fastapi_websocket_validation_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "fastapi-websocket-validation"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "fastapi_websocket_validation"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-fastapi_websocket_validation"
+}
